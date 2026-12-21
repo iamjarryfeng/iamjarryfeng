@@ -40,6 +40,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=iamjarryfeng&show_icons=true&hide_rank=true&hide_title=true&theme=transparent" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamjarryfeng&layout=compact&hide=css,html&hide_title=true&theme=transparent" alt="Top Languages" />
+  <img src="https://img.shields.io/badge/Total%20Stars-589-yellow?style=flat-square&logo=github" alt="Total Stars" />
+  <img src="https://img.shields.io/badge/Total%20Forks-174-blue?style=flat-square&logo=github" alt="Total Forks" />
+  <img src="https://img.shields.io/badge/Total%20Commits-755-brightgreen?style=flat-square&logo=git&logoColor=white" alt="Total Commits" />
 </p>
