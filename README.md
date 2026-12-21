@@ -20,17 +20,6 @@
 - 🛠️ I like building practical, local-first tools — from a freshman C course project to modern Tauri / Rust apps
 - 📫 Feel free to reach out by [email](mailto:iamjarryfeng@gmail.com)
 
-## 🚀 Featured Projects
-
-| Project | ⭐ | Description |
-| :--- | :---: | :--- |
-| [LIMS](https://github.com/iamjarryfeng/LIMS) | 142 | Library Information Management System — a console-based library management system written in pure C |
-| [DLUT-Beamer-Slide-V2](https://github.com/iamjarryfeng/DLUT-Beamer-Slide-V2) | 105 | Minimal and modern LaTeX Beamer theme for Dalian University of Technology |
-| [dlut-ipv6](https://github.com/iamjarryfeng/dlut-ipv6) | 65 | IPv6 traffic-saving guide for the Dalian University of Technology campus network |
-| [Jclip](https://github.com/iamjarryfeng/Jclip) | 2 | Local-first live stream recorder, replay, clipping, danmaku and subtitle toolkit (Tauri 2 + Rust) |
-| [clickTrans](https://github.com/iamjarryfeng/clickTrans) | 0 | Lightweight native macOS AI translation popover — select text in any app and translate with your own API key (Swift + AppKit) |
-| [ready2Run](https://github.com/iamjarryfeng/ready2Run) | 0 | Zero-dependency Node.js English learning site — typing drills, sentence cloze and a prioritised mistake book |
-
 ## 🧰 Tech Stack
 
 <p>
