@@ -6,7 +6,6 @@
 
 [![Resume](https://img.shields.io/badge/Resume-PDF-orange?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://github.com/iamjarryfeng/myResume/blob/main/ZiyangFeng_en_US-zh_CN.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ziyang%20Feng-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jarryfeng/)
-[![Zhihu](https://img.shields.io/badge/Zhihu-fuujiro-0084FF?style=flat-square&logo=zhihu&logoColor=white)](https://www.zhihu.com/people/fuujiro)
 [![Email](https://img.shields.io/badge/Email-iamjarryfeng%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:iamjarryfeng@gmail.com)
 ![Views](https://komarev.com/ghpvc/?username=iamjarryfeng&color=43CD80&style=flat-square&label=Views)
 
