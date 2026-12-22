@@ -4,7 +4,7 @@
 
 **Senior Software Engineer @ [Bitget](https://www.bitget.com/)** · Previously [Alibaba Cloud](https://cn.aliyun.com/) (DataWorks) ☁️
 
-[![Resume](https://img.shields.io/badge/Resume-PDF-orange?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://github.com/iamjarryfeng/myResume/blob/main/ZiyangFeng_en_US-zh_CN.pdf)
+[![Resume](https://img.shields.io/badge/Resume-PDF-orange?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://github.com/iamjarryfeng/myResume/blob/main/ZiyangFeng_en_US.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ziyang%20Feng-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jarryfeng/)
 [![Email](https://img.shields.io/badge/Email-iamjarryfeng%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:iamjarryfeng@gmail.com)
 ![Views](https://komarev.com/ghpvc/?username=iamjarryfeng&color=43CD80&style=flat-square&label=Views)
